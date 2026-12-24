@@ -8,7 +8,26 @@
 <itunes:author>Money Morning Digest</itunes:author>
 <itunes:image href="https://tokichiro-1598.github.io/money-digest/cover.png"/>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Wed, 23 Dec 2026 21:52:15 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:51:26 +0000</lastBuildDate>
+<item>
+<title>2026/12/25 金融ダイジェスト</title>
+<description>2026-12-25 の金融ダイジェスト。
+出典:
+- 株探（大引け）: https://kabutan.jp/news/marketnews/?b=n202612241033
+- 日本経済新聞: https://www.nikkei.com/article/DGXZQOFL23D860T21C26A2000000/
+- みんかぶ（米国株）: https://fx.minkabu.jp/news/388102
+- 中日新聞（為替）: https://chunichi.co.jp/article/1358007
+- 大和総研（日銀）: https://www.dir.co.jp/report/research/economics/japan/20261218_026266.html
+- 共同通信PRワイヤー（物価）: https://kyodonewsprwire.jp/corp/shioj/13468/
+- NHK: https://news.web.nhk/newsweb/na/nd-20261224de97225
+- 日本経済新聞（総額）: https://www.nikkei.com/article/DGXZQOUA227OZ0S6A221C2000000/
+- 日本経済新聞（国債費）: https://www.nikkei.com/article/DGXZQOUA168Y00W6A211C2000000/
+- マネックス: https://media.monex.co.jp/articles/-/30756
+- FPオフィスあしたば: https://ashitaba-mirai.jp/20122026/26848.html</description>
+<enclosure url="https://tokichiro-1598.github.io/money-digest/episodes/2026-12-25.mp3" length="845712" type="audio/mpeg"/>
+<guid isPermaLink="false">money-digest-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
+</item>
 <item>
 <title>2026/12/24 金融ダイジェスト</title>
 <description>2026-12-24 の金融ダイジェスト。
